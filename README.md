@@ -29,6 +29,7 @@ Full-stack MERN developer tool that reviews code across JavaScript, Java, Python
 - MongoDB + Mongoose persistence (`GET /ai/history`, `DELETE /ai/history/:id`) with a dark-mode split-pane UI
 
 [![Code](https://img.shields.io/badge/Code-View_Repo-181717?style=flat-square&logo=github)](https://github.com/swapnaja2134/codelens-ai)
+<img width="600" height="300" alt="CodeLens AI" src="https://github.com/user-attachments/assets/96cfb58a-d7bb-4775-b803-357d18db92ed" />
 
 ### 🤖 IntelliHire: AI-Powered Applicant Tracking System
 ![Status](https://img.shields.io/badge/Status-In_Progress-f59e0b?style=flat-square)
