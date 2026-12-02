@@ -18,19 +18,6 @@ Electrical Engineering graduate (SPPU, 2026) turned **Full Stack Developer** spe
 
 ## 🚀 Projects
 
-### 🔍 CodeLens AI: Intelligent Code Reviewer & Test Generator
-![Status](https://img.shields.io/badge/Status-Completed-22c55e?style=flat-square)
-`MongoDB` `Express.js` `React.js` `Node.js` `Mongoose` `Gemini API` `Vite`
-
-Full-stack MERN developer tool that reviews code across JavaScript, Java, Python, and C++ with persistent review history.
-
-- 4 diagnostic modes: Bug Review & Fix, Big-O Optimization, Step-by-Step Explanation, and Unit Test Generation (Jest, JUnit 5, PyTest, GoogleTest)
-- Google Gemini API (`gemini-3.5-flash-lite`) integration with automatic retry and fallback logic
-- MongoDB + Mongoose persistence (`GET /ai/history`, `DELETE /ai/history/:id`) with a dark-mode split-pane UI
-
-[![Code](https://img.shields.io/badge/Code-View_Repo-181717?style=flat-square&logo=github)](https://github.com/swapnaja2134/codelens-ai)
-<img width="600" height="400" alt="CodeLens AI" src="https://github.com/user-attachments/assets/96cfb58a-d7bb-4775-b803-357d18db92ed" />
-
 ### 🤖 IntelliHire: AI-Powered Applicant Tracking System
 ![Status](https://img.shields.io/badge/Status-In_Progress-f59e0b?style=flat-square)
 `Java` `Spring Boot` `Spring Security` `JWT` `MySQL` `PDFBox` `Groq API` `React.js`
@@ -63,6 +50,22 @@ Full-stack library app with role-based access and AI-powered book search.
 [![Frontend](https://img.shields.io/badge/Frontend-Code-181717?style=flat-square&logo=github)](https://github.com/swapnaja2134/library-frontend)
 
 <sub>Free Render tier: the first load can take 30–60 seconds.</sub>
+
+### 🔍 CodeLens AI: Intelligent Code Reviewer & Test Generator
+![Status](https://img.shields.io/badge/Status-Completed-22c55e?style=flat-square)
+`MongoDB` `Express.js` `React.js` `Node.js` `Mongoose` `Gemini API` `Vite`
+
+<div align="center">
+<img width="600" height="340" alt="CodeLens AI" src="https://github.com/user-attachments/assets/9cc616b5-940d-416d-9848-07ae4891103a" />
+
+Full-stack MERN developer tool that reviews code across JavaScript, Java, Python, and C++ with persistent review history.
+</div>
+
+- 4 diagnostic modes: Bug Review & Fix, Big-O Optimization, Step-by-Step Explanation, and Unit Test Generation (Jest, JUnit 5, PyTest, GoogleTest)
+- Google Gemini API (`gemini-3.5-flash-lite`) integration with automatic retry and fallback logic
+- MongoDB + Mongoose persistence (`GET /ai/history`, `DELETE /ai/history/:id`) with a dark-mode split-pane UI
+
+[![Code](https://img.shields.io/badge/Code-View_Repo-181717?style=flat-square&logo=github)](https://github.com/swapnaja2134/codelens-ai)
 
 ## 🛠️ Tech Stack
 
