@@ -102,8 +102,9 @@ A web app with a built-in **Resume Builder** that generates a full resume as a d
 
 > [!NOTE]
 > Both live demos run on Render's free tier, so the first load can take 30–60 seconds.
-<img width="300" height="450" alt="image" src="https://github.com/user-attachments/assets/9dcd5597-d9b0-406a-aaef-e309d3c5a324" />
-
+<div align="center">
+<img width="350" height="450" alt="image" src="https://github.com/user-attachments/assets/9dcd5597-d9b0-406a-aaef-e309d3c5a324" />
+</div>
 ---
 
 ### 🔍 CodeLens AI: Code Reviewer & Test Generator
