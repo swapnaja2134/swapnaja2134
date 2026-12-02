@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,100:0f766e&height=160&section=header&text=Swapnaja%20Khemkar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20(Java%20%26%20MERN)%20%7C%20Pune&descAlignY=60&descSize=17" width="100%" />
+# Hi, I'm Swapnaja Khemkar 👋
+### Full Stack Developer (Java & MERN) · Pune, India
 
 ![Open to Work](https://img.shields.io/badge/Open_to_Work-Full_Stack_%2F_Software_Developer-0f766e?style=for-the-badge)
 
@@ -79,8 +80,8 @@ REST APIs · Spring Security · JWT · JPA · Mongoose · JUnit & Mockito · DSA
 - **B.E. Electrical Engineering**, SPPU (2022 – 2026) · CGPA: 6.55/10
 - **Certifications:** DSA (Completion) · NPTEL Soft Skills & Personality Development
 
+---
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:064e3b&height=70&section=footer" width="100%" />
-
+<sub>Built with Java, Spring Boot & MERN · Open to Full-Stack & Backend Developer opportunities</sub>
 </div>
