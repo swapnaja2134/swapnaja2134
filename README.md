@@ -68,6 +68,8 @@ public class Swapnaja extends FullStackDeveloper {
 <div align="center">
   <img width="620" alt="Library Management System" src="https://github.com/user-attachments/assets/32e28eec-f8a6-4ad6-a1e5-9fe196ed8561" />
   <br/>
+  <img width="620" alt="Library Management System Login UI" src="./assets/Screenshot%202026-12-26%20151520.png" />
+  <br/>
   <sub>Spring Boot REST API (20+ endpoints), JWT & RBAC, cloud MySQL, Gemini search fallback, and 19 JUnit/Mockito tests.</sub>
 </div>
 
@@ -84,7 +86,13 @@ public class Swapnaja extends FullStackDeveloper {
 ![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![React.js](https://img.shields.io/badge/React_Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-Scans `.env` files for exposed secrets, weak values, and formatting issues while generating safe `.env.example` templates, backed by JWT middleware and persistent `User` / `ScanLog` history.
+<div align="center">
+  <img width="620" alt="EnvGuard Scanner" src="./assets/Screenshot%202026-12-26%20153334.png" />
+  <br/>
+  <img width="620" alt="EnvGuard Login Modal" src="./assets/Screenshot%202026-12-26%20153353.png" />
+  <br/>
+  <sub>Scans .env files for exposed secrets, generates safe .env.example templates, and saves history with JWT auth.</sub>
+</div>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://envguard-frontend.vercel.app)
 [![Repo](https://img.shields.io/badge/Code-Repo-181717?style=for-the-badge&logo=github)](https://github.com/swapnaja2134/envguard)
@@ -96,7 +104,11 @@ Scans `.env` files for exposed secrets, weak values, and formatting issues while
 ![React.js](https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-Responsive storefront for a Pune kidswear brand featuring age/size filtering, `localStorage` cart persistence, bundle pricing, and WhatsApp Cash-on-Delivery checkout.
+<div align="center">
+  <img width="620" alt="KiddoCloud Storefront" src="./assets/Screenshot%202026-12-26%20154531.png" />
+  <br/>
+  <sub>Pune cotton kidswear storefront with age/size filters, localStorage cart, combo pricing, and WhatsApp COD checkout.</sub>
+</div>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://kiddocloud-demo.vercel.app)
 
@@ -141,6 +153,10 @@ Full-stack web and mobile job/reel platform featuring a built-in **Resume Builde
 ### 🤖 IntelliHire — AI-Powered Applicant Tracking System
 ![Status](https://img.shields.io/badge/Status-In_Progress-f59e0b?style=flat-square)
 
+<div align="center">
+  <img width="520" alt="IntelliHire ATS Recruiter Login" src="./assets/Screenshot%202026-12-26%20152927.png" />
+</div>
+
 ```mermaid
 flowchart LR
     A["📄 PDF Resume"] --> B["Apache PDFBox<br/>text extraction"]
@@ -154,7 +170,7 @@ flowchart LR
 - Secured with stateless **JWT**, BCrypt hashing, and recruiter/candidate role controls
 
 [![Frontend](https://img.shields.io/badge/Live_Frontend-Vercel-10b981?style=for-the-badge&logo=vercel&logoColor=white)](https://intellihire-frontend-ten.vercel.app)
-[![Backend](https://img.shields.io/badge/Backend_API-Render-2563eb?style=for-the-badge&logo=render&logoColor=white)](https://intellihire-backend-6jjf.onrender.com)
+[![Backend API](https://img.shields.io/badge/Backend_API-Render-2563eb?style=for-the-badge&logo=render&logoColor=white)](https://intellihire-backend-6jjf.onrender.com)
 [![Repo](https://img.shields.io/badge/Backend-Repo-181717?style=for-the-badge&logo=github)](https://github.com/swapnaja2134/intellihire-backend)
 
 ---
