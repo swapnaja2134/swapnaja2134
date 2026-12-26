@@ -67,9 +67,7 @@ public class Swapnaja extends FullStackDeveloper {
 
 <div align="center">
   <img width="620" alt="Library Management System" src="https://github.com/user-attachments/assets/32e28eec-f8a6-4ad6-a1e5-9fe196ed8561" />
-  <br/>
-  <img width="620" alt="Library Management System Login UI" src="./assets/Screenshot%202026-12-26%20151520.png" />
-  <br/>
+  
   <sub>Spring Boot REST API (20+ endpoints), JWT & RBAC, cloud MySQL, Gemini search fallback, and 19 JUnit/Mockito tests.</sub>
 </div>
 
@@ -87,9 +85,8 @@ public class Swapnaja extends FullStackDeveloper {
 ![React.js](https://img.shields.io/badge/React_Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 <div align="center">
-  <img width="620" alt="EnvGuard Scanner" src="./assets/Screenshot%202026-12-26%20153334.png" />
-  <br/>
-  <img width="620" alt="EnvGuard Login Modal" src="./assets/Screenshot%202026-12-26%20153353.png" />
+  <img width="620"  alt="Screenshot 2026-12-26 153313" src="https://github.com/user-attachments/assets/807b5da1-fc9b-4a8f-9c87-112b178dbbec" />
+
   <br/>
   <sub>Scans .env files for exposed secrets, generates safe .env.example templates, and saves history with JWT auth.</sub>
 </div>
@@ -105,7 +102,8 @@ public class Swapnaja extends FullStackDeveloper {
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 <div align="center">
-  <img width="620" alt="KiddoCloud Storefront" src="./assets/Screenshot%202026-12-26%20154531.png" />
+ <img width="620"  alt="Screenshot 2026-12-26 154531" src="https://github.com/user-attachments/assets/df5b42b8-f42a-4aa4-aec0-3c382c86eb60" />
+
   <br/>
   <sub>Pune cotton kidswear storefront with age/size filters, localStorage cart, combo pricing, and WhatsApp COD checkout.</sub>
 </div>
@@ -122,7 +120,8 @@ Full-stack web and mobile job/reel platform featuring a built-in **Resume Builde
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Render-10b981?style=for-the-badge&logo=render&logoColor=white)](https://jobreels-web.onrender.com)
 
 <div align="center">
-<img width="350" height="550" alt="JobReels preview" src="https://github.com/user-attachments/assets/9dcd5597-d9b0-406a-aaef-e309d3c5a324" />
+<img width="337" height="441" alt="Screenshot 2026-11-30 211415" src="https://github.com/user-attachments/assets/3988b86d-a951-4326-a2ee-6ae5e20cb691" />
+
 </div>
 
 ---
@@ -136,7 +135,8 @@ Full-stack web and mobile job/reel platform featuring a built-in **Resume Builde
 ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 <div align="center">
-  <img width="620" alt="CodeLens AI" src="https://github.com/user-attachments/assets/9cc616b5-940d-416d-9848-07ae4891103a" />
+ <img width="960" height="540" alt="Screenshot 2026-12-02 131228" src="https://github.com/user-attachments/assets/4432942b-041d-4787-b195-1e4b8a701c37" />
+
   <br/>
   <sub>Multi-language review, Big-O feedback, unit test generation, and MongoDB history with retry/fallback handling.</sub>
 </div>
